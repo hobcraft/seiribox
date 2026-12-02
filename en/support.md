@@ -25,6 +25,19 @@ Replies usually take a few days. For bug reports, the following helps a lot:
 
 ## FAQ
 
+### How much can I use for free?
+
+You can keep any 2 of the 18 features switched on at the same time, with no time limit.
+Switch one off and you can switch another on instead. To use them all at once, buy it once inside
+the app — a one-time purchase, not a subscription. Use “Unlock every feature…” at the bottom of the window.
+
+### I bought it before, but it says “free version”
+
+If you bought the paid version 1.0, every feature stays unlocked at no extra cost. This normally
+happens automatically. If it doesn’t, open “Unlock every feature…” at the bottom of the window and
+click “Restore Purchase” (you need to be signed in with the Apple ID you bought it with).
+The same steps apply if you bought the upgrade inside the app and are using another Mac or reinstalling.
+
 ### Can I undo something that was moved by mistake?
 
 Yes. Open “Show History” at the bottom right of the window. Actions are listed

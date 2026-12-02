@@ -6,14 +6,18 @@ permalink: /en/privacy/
 
 # SeiriBox Privacy Policy
 
-Last updated: September 22, 2026
+Last updated: December 2, 2026
 
 SeiriBox (“the app”) does not collect any personal information.
 
 ## Information we do not collect
 
 The app sends nothing anywhere — no identifying information, no usage statistics,
-no crash reports. It contains no networking code at all, and no account is required.
+no crash reports. The app itself makes no network connections, and no account is required.
+
+In-app purchases are handled by Apple’s App Store. Information Apple handles for a purchase is
+covered by Apple’s privacy policy. The developer receives only aggregated sales figures that do
+not identify you.
 
 If you have allowed “Share with App Developers” in macOS, crash information may be
 shared with the developer by macOS through Apple when the app quits unexpectedly.
