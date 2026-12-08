@@ -6,8 +6,6 @@ permalink: /en/privacy/
 
 # SeiriBox Privacy Policy
 
-Last updated: December 2, 2026
-
 SeiriBox (“the app”) does not collect any personal information.
 
 ## Information we do not collect
@@ -67,3 +65,5 @@ There is nothing to share, so nothing is shared.
 ## Contact
 
 See the [Support page]({{ site.baseurl }}/en/support/).
+
+Last updated: December 2, 2026
