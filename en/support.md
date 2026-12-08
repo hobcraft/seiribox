@@ -10,7 +10,7 @@ Questions, bug reports and requests are welcome by email.
 
 ## Contact
 
-**Email: yumsaki@gol.com**
+**Email: hobcraft.apps@icloud.com**
 
 Replies usually take a few days. For bug reports, the following helps a lot:
 
